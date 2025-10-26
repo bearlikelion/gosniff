@@ -1,0 +1,29 @@
+hostname: Valve CS:GO US East Server (srcds102.123.32)
+version : 1.34.8.1/13481 6003 secure
+udp/ip  : 208.78.165.185:27046
+os      :  Linux
+type    :  official dedicated
+map     : de_overpass
+players : 16 humans, 0 bots (16/0 max) (not hibernating)
+
+# userid name uniqueid connected ping loss state rate
+# 806 2 "Kfegal" STEAM_1:1:79656826 14:50 66 0 active 80000
+# 828 3 "Roaler" STEAM_1:0:51460919 02:17 3719 81 spawning 80000
+# 107 4 "TheFabulousTyrant" STEAM_1:1:71693390  6:24:41 83 0 active 80000
+# 807 5 "BEAR PANTS" STEAM_0:1:12011208 13:21 48 0 active 80000
+# 793 6 "Fade_Shotz™" STEAM_1:1:25855586 15:16 62 0 active 80000
+# 762 7 "The Dr Fury" STEAM_1:1:116557785 34:01 76 0 active 80000
+# 829 8 "Marx" STEAM_1:0:11955241 01:03 122 0 active 80000
+# 734 9 "*$taY*fRe$h*" STEAM_1:0:22972163 37:29 63 0 active 80000 #Private Profile
+# 829 8 "Namaste" STEAM_0:0:79457759 01:03 122 0 active 80000 #Certain Smurf
+# 810 10 "wallnutkiller" STEAM_1:1:80372551 04:13 65 0 active 80000
+# 811 11 "Latnarina#road2DMG" STEAM_1:1:46384502 04:13 78 0 active 80000
+# 814 13 "Dont Touch My AWP :D" STEAM_1:1:113428718 04:10 49 0 active 80000
+# 787 14 "AdmiraL oDbRoLiC" STEAM_1:1:116144645 18:52 56 0 active 80000
+# 790 15 "Barbados Slim" STEAM_1:0:44212230 15:32 63 0 active 80000
+# 795 16 "FlipKiller411" STEAM_1:1:97737203 15:12 59 0 active 80000
+# 815 17 "Fight me at Pax" STEAM_1:0:51535968 04:07 76 0 active 80000
+# 827 27 "Killzya2fast" STEAM_1:1:22085398 03:49 74 0 active 80000
+# 825 28 "Vodolaz" STEAM_0:1:73200993 05:49 74 0 active 80000 #VAC Ban
+STEAM_0:0:99094105 #overwatched
+#end
